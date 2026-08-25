@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Karima — Joyeux anniversaire</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="progress-bar"></div>
+
+<button class="music-toggle paused" aria-label="Activer ou couper la musique">
+  <span class="music-icon">
+    <span class="music-bars"><span></span><span></span><span></span></span>
+  </span>
+  <span class="music-label">Musique</span>
+</button>
+
+<audio id="bg-music" loop preload="auto">
+  <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ===================== SECTION 1 — HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-particles"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Pour ma grande sœur...</p>
+    <div class="hero-photo-frame">
+      <img src="images/moment-parc.jpg" alt="Karima et son petit frère">
+    </div>
+    <h1 class="hero-name">Karima MAROUB</h1>
+    <p class="hero-wish">Joyeux anniversaire 🤍</p>
+    <button class="hero-cta" data-scroll-to="#souvenirs">
+      J'ai quelque chose à te dire...
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="scroll-hint"><div class="line"></div></div>
+</section>
+
+<!-- ===================== SECTION 2 — NOS SOUVENIRS ===================== -->
+<section class="souvenirs section-pad" id="souvenirs">
+  <div class="container">
+    <span class="section-eyebrow reveal">Chapitre I</span>
+    <h2 class="section-title reveal">Des souvenirs que je garderai toujours</h2>
+
+    <div class="memory-block">
+      <div class="memory-photo reveal">
+        <div class="polaroid">
+          <img src="images/moment-parc.jpg" alt="Karima et Taoufiq en promenade">
+          <p class="polaroid-caption">Toujours là, depuis toujours.</p>
+        </div>
+      </div>
+      <div class="memory-text reveal reveal-delay-2">
+        <p class="memory-phrase">Une simple après-midi ensemble, et pourtant, c'est <span class="accent">exactement ces moments-là</span> que je n'oublie jamais.</p>
+      </div>
+    </div>
+
+    <div class="memory-block reverse">
+      <div class="memory-photo reveal">
+        <div class="polaroid">
+          <img src="images/soiree-duo.jpg" alt="Karima et Taoufiq lors d'une soirée">
+          <p class="polaroid-caption">Des années de souvenirs...</p>
+        </div>
+      </div>
+      <div class="memory-text reveal reveal-delay-2">
+        <p class="memory-phrase">Peu importe où la vie nous mène, il y a toujours une place réservée <span class="accent">l'un pour l'autre</span>.</p>
+      </div>
+    </div>
+
+    <div class="memory-block">
+      <div class="memory-photo reveal">
+        <div class="polaroid">
+          <img src="images/exterieur.jpg" alt="Karima, moment naturel" style="object-position: center 25%;">
+          <p class="polaroid-caption">Et toujours cette même complicité.</p>
+        </div>
+      </div>
+      <div class="memory-text reveal reveal-delay-2">
+        <p class="memory-phrase">Même dans les petits instants du quotidien, il y a une <span class="accent">présence</span> qui me rassure et qui me rend heureux.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION 3 — MA GRANDE SŒUR ===================== -->
+<section class="grande-soeur section-pad" id="grande-soeur">
+  <div class="container">
+    <span class="section-eyebrow reveal">Chapitre II</span>
+    <h2 class="section-title reveal">Ma grande sœur</h2>
+
+    <div class="identity-words">
+      <span class="identity-word reveal">Docteure.</span>
+      <span class="identity-word reveal reveal-delay-1">Épouse.</span>
+      <span class="identity-word reveal reveal-delay-2">Maman.</span>
+      <span class="identity-word final reveal reveal-delay-3">Et surtout... ma grande sœur.</span>
+    </div>
+
+    <div class="identity-photo reveal reveal-delay-2">
+      <img src="images/voyage-2.jpg" alt="Karima, souriante">
+    </div>
+
+    <p class="identity-line reveal reveal-delay-3">Une femme forte, généreuse, souriante et toujours précieuse pour ceux qui l'entourent.</p>
+
+    <div class="identity-duo reveal reveal-delay-3">
+      <div class="identity-duo-photo"><img src="images/voyage-1.jpg" alt="Karima en voyage"></div>
+      <div class="identity-duo-photo"><img src="images/soiree-solo.jpg" alt="Karima élégante en soirée"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION 4 — LES ROLES ===================== -->
+<section class="roles section-pad" id="roles">
+  <div class="container">
+    <span class="section-eyebrow reveal">Chapitre III</span>
+    <h2 class="section-title reveal">Une femme aux multiples rôles</h2>
+
+    <div class="roles-grid">
+      <div class="role-card reveal">
+        <div class="role-icon">👩‍⚕️</div>
+        <h3 class="role-title">Docteure</h3>
+        <p class="role-desc">Une femme qui a construit son parcours avec sérieux et détermination.</p>
+      </div>
+      <div class="role-card reveal reveal-delay-1">
+        <div class="role-icon">💍</div>
+        <h3 class="role-title">Épouse</h3>
+        <p class="role-desc">Une femme qui construit sa famille avec amour.</p>
+      </div>
+      <div class="role-card reveal reveal-delay-2">
+        <div class="role-photo"><img src="images/maman-bebe.jpg" alt="Karima avec son enfant"></div>
+        <div class="role-icon">👨‍👩‍👧‍👦</div>
+        <h3 class="role-title">Maman</h3>
+        <p class="role-desc">Une maman de trois enfants, entourée de sa famille.</p>
+      </div>
+      <div class="role-card special reveal reveal-delay-3">
+        <div class="role-icon">🤍</div>
+        <h3 class="role-title">Grande sœur</h3>
+        <p class="role-desc">Une grande sœur qui occupe une place unique dans ma vie.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION 5 — CE QUE JE NE TE DIS PAS TOUJOURS ===================== -->
+<section class="lettre-intro" id="lettre">
+  <div class="lettre-intro-inner">
+    <span class="section-eyebrow reveal">Chapitre IV</span>
+    <h2 class="section-title reveal" style="margin-bottom: 46px;">Ce que je ne te dis pas toujours...</h2>
+    <p class="lettre-lead reveal reveal-delay-1">On ne se dit peut-être pas toujours tout...</p>
+    <p class="lettre-lead strong reveal reveal-delay-2">...mais aujourd'hui, je veux que tu le saches.</p>
+
+    <button class="envelope-btn reveal reveal-delay-3">
+      <span class="envelope-icon">
+        <svg viewBox="0 0 64 46" fill="none">
+          <rect x="1" y="1" width="62" height="44" rx="3" fill="#FAF6EF" stroke="#C9A876" stroke-width="1.5"/>
+          <path d="M2 3L32 27L62 3" stroke="#C9A876" stroke-width="1.5" fill="none"/>
+        </svg>
+      </span>
+      💌 Ouvrir ma lettre
+    </button>
+  </div>
+</section>
+
+<!-- ===================== LETTER MODAL ===================== -->
+<div class="letter-overlay">
+  <div class="letter-paper">
+    <button class="letter-close" aria-label="Fermer la lettre">&times;</button>
+    <div class="letter-body">
+      <p>Ma chère Karima,</p>
+
+      <p>Il y a des choses qu'on garde en soi, simplement parce qu'on pense que l'autre les sait déjà. Alors aujourd'hui, je prends un moment pour te le dire vraiment : tu comptes énormément pour moi.</p>
+
+      <p>Depuis toujours, tu es ma grande sœur, celle qui a toujours été là, à sa manière, dans les bons comme dans les moins bons moments. On a grandi avec nos souvenirs, nos habitudes, nos petites disputes et surtout notre complicité. Et malgré les années qui passent, cette proximité entre nous n'a jamais changé.</p>
+
+      <p>Je te regarde parfois et je suis fier de la femme que tu es devenue. Docteure, tu as construit ton parcours avec beaucoup de sérieux. Épouse, tu bâtis ta famille avec amour. Maman de trois enfants, tu donnes tout ce que tu as pour eux. Mais avant tout ça, pour moi, tu resteras toujours ma grande sœur — et c'est peut-être le rôle qui compte le plus.</p>
+
+      <p>J'aime te voir heureuse. J'aime te voir sourire, entourée des tiens. Et je veux que tu saches que je serai toujours là, comme toi tu l'as toujours été pour moi.</p>
+
+      <p>Je te souhaite simplement de rester toujours aussi heureuse, entourée de ceux que tu aimes.</p>
+    </div>
+    <p class="letter-signature">Ton petit frère,<br>Taoufiq ❤️</p>
+  </div>
+</div>
+
+<!-- ===================== SECTION 7 — CELEBRATION ===================== -->
+<section class="celebration" id="celebration">
+  <canvas id="confetti-canvas"></canvas>
+  <div class="container" style="position:relative; z-index:2;">
+    <div class="celebration-cake reveal">🎂</div>
+    <h2 class="celebration-title reveal reveal-delay-1">Joyeux anniversaire Karima</h2>
+    <p class="celebration-line reveal reveal-delay-2">Aujourd'hui, je ne célèbre pas seulement ton anniversaire...</p>
+    <p class="celebration-line strong reveal reveal-delay-3">Je célèbre la chance de t'avoir comme grande sœur.</p>
+  </div>
+</section>
+
+<!-- ===================== SECTION 8 — VOEUX ===================== -->
+<section class="voeux section-pad" id="voeux">
+  <div class="container">
+    <span class="section-eyebrow reveal">Chapitre V</span>
+    <h2 class="section-title reveal">Mes vœux pour toi</h2>
+
+    <div class="voeux-grid">
+      <div class="voeu-chip reveal"><span class="emoji">✨</span> Bonheur</div>
+      <div class="voeu-chip reveal reveal-delay-1"><span class="emoji">🤍</span> Santé</div>
+      <div class="voeu-chip reveal reveal-delay-2"><span class="emoji">🌷</span> Amour</div>
+      <div class="voeu-chip reveal reveal-delay-3"><span class="emoji">👨‍👩‍👧‍👦</span> Famille</div>
+      <div class="voeu-chip reveal reveal-delay-4"><span class="emoji">🌟</span> Réussite</div>
+      <div class="voeu-chip reveal"><span class="emoji">🌸</span> Sérénité</div>
+    </div>
+
+    <p class="voeux-text reveal reveal-delay-2">Que cette nouvelle année de ta vie soit remplie de bonheur, de santé, de réussite et de beaux moments auprès de ta famille.</p>
+  </div>
+</section>
+
+<!-- ===================== SECTION 9 — FINAL ÉMOTIONNEL ===================== -->
+<section class="finale" id="finale">
+  <div class="finale-inner">
+    <div class="finale-photo reveal">
+      <img src="images/soiree-duo.jpg" alt="Karima et Taoufiq">
+    </div>
+    <p class="finale-question reveal reveal-delay-1">Et si je devais choisir ma grande sœur une deuxième fois...</p>
+    <p class="finale-answer reveal reveal-delay-2">Je te choisirais encore. 🤍</p>
+    <p class="finale-birthday reveal reveal-delay-3">Joyeux anniversaire ma grande sœur Karima.</p>
+    <p class="finale-love reveal reveal-delay-3">Je t'aime énormément et je serai toujours heureux de te voir heureuse.</p>
+    <p class="finale-sign reveal reveal-delay-4">— Ton petit frère, Taoufiq ❤️</p>
+  </div>
+</section>
+
+<button class="back-top" aria-label="Retour en haut">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
